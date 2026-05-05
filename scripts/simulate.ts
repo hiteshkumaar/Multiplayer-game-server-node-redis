@@ -1,6 +1,6 @@
 import { io, Socket } from 'socket.io-client';
 
-const SERVER_URL = 'http://localhost:3000';
+const SERVER_URL = process.env.SERVER_URL || 'http://localhost:3000';
 const PLAYER_COUNT = 10;
 const ROOM_ID = 'test_room_1';
 const ACTION_INTERVAL_MS = 100; // 10 updates per second
